@@ -1,6 +1,6 @@
 # Testing
 
-Run: `python -m pytest` (≈ 35 s; no network, no API key). **94 tests passed** in the final local run (Windows, Python 3.11.9). GitHub Actions: workflow configured in `.github/workflows/ci.yml`, **never executed** (no remote).
+Run: `python -m pytest` (≈ 35 s; no network, no API key). **99 tests passed** in the latest local run (94 at the original freeze; 5 added for the real-data runs) (Windows, Python 3.11.9). GitHub Actions: workflow in `.github/workflows/ci.yml` ran once on GitHub (Linux, Python 3.11) and passed: https://github.com/krishna26005-debug/drifttrace/actions/runs/48536910846
 
 | File | Tests | Covers |
 |---|---|---|

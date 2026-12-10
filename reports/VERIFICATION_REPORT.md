@@ -22,7 +22,7 @@ Environment: Windows 11, Python 3.11.9, Git 2.54, Docker 29.9.3 (daemon running)
 
 ## NOT verified (and why)
 * **Live LLM integration** (SUPERSEDED, see "Live LLM smoke test" at the end): originally no provider request had been made. Provider code is tested only against `httpx.MockTransport` / scripted mocks. No token usage or cost was measured. To run it: set `LLM_*` in a local `.env` (see README) then `python scripts/live_smoke_test.py`.
-* **GitHub Actions**: `.github/workflows/ci.yml` exists; the repo has no remote and the workflow **has never run**.
+* **GitHub Actions**: `.github/workflows/ci.yml` exists; superseded: after pushing to GitHub the workflow ran once and both jobs (pytest, Docker build) succeeded: https://github.com/krishna26005-debug/drifttrace/actions/runs/48536910846. One run on one commit, Linux runner, Python 3.11.
 * **Public deployment**: not performed (no account/authorization). No public URL exists or was opened.
 * **OrbitDesk**: source not found; not integrated.
 * `pip install -r requirements-dev.txt` on a clean venv and `pip install -e .` were not executed (dependencies were already installed). `requirements.txt` was exercised by the Docker build.

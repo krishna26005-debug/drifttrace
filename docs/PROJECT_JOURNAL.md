@@ -43,7 +43,7 @@
 | 11 API | done | 13 routes; read-only mode |
 | 12 UI | done | 7 pages; screenshots captured and inspected |
 | 13 Security/privacy | done | docs + code controls; no assessment claimed |
-| 14 Testing | done | 94 tests passing locally; Docker built/run; CI configured not run |
+| 14 Testing | done | 94 tests passing locally; Docker built/run; CI: 1 run passed on GitHub (https://github.com/krishna26005-debug/drifttrace/actions/runs/48536910846) |
 | 15 Deployment | **prepared, not deployed** | needs GitHub + Streamlit Cloud account |
 | LLM addendum | implemented, mock-tested, mock-tested + live smoke runs on local Ollama llama3.2:3b and hosted Gemini 2.5 Flash (OpenAI-compat endpoint) | no API credentials |
 

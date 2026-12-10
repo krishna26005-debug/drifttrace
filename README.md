@@ -4,7 +4,7 @@ DriftTrace answers: **"Why did my AI application's behavior change between versi
 It runs the same evaluation cases against both versions, finds the cases that changed, proposes candidate explanations from the version diff and traces, then runs **controlled reruns** (add one change to A / revert one change in B) to decide which explanations the evidence **supports, weakens, or cannot decide**. It can answer *"Inconclusive — more evidence is required."*
 
 > **Honesty box.** Everything here runs on a **synthetic** knowledge base ("Lumen Workspace" help center), **author-written** evaluation cases and **injected** regressions, using a **deterministic extractive reference agent (not an LLM)**. Reported results are **offline deterministic / recorded**; no live-model numbers exist (no provider credentials were available). The investigator measures recovery of *injected* changes — **not** real-world root-cause accuracy.
-> **OrbitDesk was not available; it was not integrated.** **Not publicly deployed** (deployment-ready; see `docs/DEPLOYMENT.md`). GitHub Actions workflow is configured but **has not run**.
+> **OrbitDesk was not available; it was not integrated.** **Not publicly deployed** (deployment-ready; see `docs/DEPLOYMENT.md`). GitHub Actions: one run on the pushed commit passed (test job + Docker build): https://github.com/krishna26005-debug/drifttrace/actions/runs/48536910846
 
 | Screenshot (real, captured from the running app) | |
 |---|---|
@@ -54,8 +54,8 @@ A larger follow-up (6 consecutive MkDocs release pairs, 523 template-generated q
 |---|---|
 | Offline deterministic (all reported numbers) | ✅ works |
 | Recorded artifacts (what UI/API show) | ✅ works |
-| Local live model (Ollama via `openai_compat`) | implemented, mock-tested, **not run** (Ollama not installed) |
-| Hosted live model (Anthropic / OpenAI-compatible) | implemented, mock-tested, **not run** (no credentials) |
+| Local live model (Ollama via `openai_compat`, llama3.2:3b) | mock-tested + one live smoke run (2 calls, ok) |
+| Hosted live model: Gemini 2.5 Flash via OpenAI-compatible endpoint | mock-tested + one live smoke run (2 calls, ok); Anthropic/OpenAI endpoints **not run** |
 A Claude Code subscription is **not** an API credential; you need a provider API key (or a local model).
 
 ## Setup (Windows, from the repo root)
