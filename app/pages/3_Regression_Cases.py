@@ -32,11 +32,14 @@ if reg["latency_change"]["flagged"]:
 
 st.subheader("Transitions by category")
 cats = sorted(reg["by_category"])
-order = [("pass_to_fail", "Pass → fail", "#c62828"), ("fail_to_pass", "Fail → pass", "#2e7d32"), ("fail_fail", "Fail in both", "#8d6e63"), ("pass_pass", "Pass in both", "#90a4ae"), ("unevaluable", "Unevaluable", "#cfd8dc"), ("error", "Error", "#6a1b9a")]
+order = [("pass_to_fail", "Pass → fail", "#FB7185"), ("fail_to_pass", "Fail → pass", "#34D399"), ("fail_fail", "Fail in both", "#FBBF24"), ("pass_pass", "Pass in both", "#4B5683"), ("unevaluable", "Unevaluable", "#8B93B8"), ("error", "Error", "#7C6CFF")]
 fig = go.Figure()
 for key, label, color in order:
     fig.add_bar(y=cats, x=[reg["by_category"][c].get(key, 0) for c in cats], name=label, orientation="h", marker_color=color)
-fig.update_layout(barmode="stack", height=380, margin=dict(l=10, r=10, t=10, b=10), legend=dict(orientation="h", y=-0.15), xaxis_title="cases")
+from components import theme
+fig.update_layout(barmode="stack", xaxis_title="cases", bargap=0.3)
+theme.style_fig(fig, 380)
+fig.update_traces(marker_line_width=0)
 st.plotly_chart(fig, width="stretch")
 
 st.subheader("Changed cases")

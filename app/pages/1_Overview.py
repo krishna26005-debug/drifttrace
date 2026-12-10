@@ -9,11 +9,11 @@ b = ui.bundle(sid)
 enh = b["investigations"]["drifttrace-enhanced"]
 reg = b["regression"]
 
-st.markdown(
-    "DriftTrace compares two versions of an AI application on the **same evaluation cases**, finds the cases whose behavior changed, "
-    "forms **candidate explanations** from the version diff and traces, and then runs **controlled reruns** (add one change to A, revert one change in B) "
-    "to see which explanations the evidence supports, weakens, or cannot decide. It is explicit about uncertainty: it can answer "
-    "**“Inconclusive — more evidence is required.”**")
+from components import theme
+st.markdown(theme.hero("Find out why your AI app changed, and say so honestly when you can't.",
+    "DriftTrace compares two versions on the same evaluation cases, finds what regressed, and runs controlled reruns to see which change the evidence supports, weakens, "
+    "or cannot decide. It can answer <b>“Inconclusive — more evidence is required.”</b>"), unsafe_allow_html=True)
+st.markdown(theme.pipeline(), unsafe_allow_html=True)
 
 c1, c2, c3, c4 = st.columns(4)
 sa, sb = reg["summary_a"], reg["summary_b"]

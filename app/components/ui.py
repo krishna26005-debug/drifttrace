@@ -14,19 +14,8 @@ from drifttrace.storage.repository import Repository  # noqa: E402
 DEFAULT_SCENARIO = "TST-S11"
 READ_ONLY = os.environ.get("DRIFTTRACE_READ_ONLY", "0") == "1"
 
-CSS = """
-<style>
-.block-container {padding-top: 2rem; max-width: 1200px;}
-.dt-badge {display:inline-block; padding:2px 10px; border-radius:12px; font-size:0.78rem; font-weight:600; margin-right:6px; border:1px solid transparent;}
-.dt-ok {background:#e6f4ea; color:#0b5d22; border-color:#b7dfc4;}
-.dt-warn {background:#fff4e0; color:#7a4a00; border-color:#f0d29b;}
-.dt-bad {background:#fde8e8; color:#8a1c1c; border-color:#f3b8b8;}
-.dt-info {background:#e8f0fe; color:#1a3d8f; border-color:#b9cdf6;}
-.dt-muted {background:#f1f3f4; color:#3c4043; border-color:#d8dbde;}
-.dt-card {border:1px solid #e1e4e8; border-radius:10px; padding:14px 16px; background:#fff; margin-bottom:10px;}
-.dt-small {font-size:0.85rem; color:#4a5056;}
-</style>
-"""
+from components import theme  # noqa: E402
+CSS = theme.CSS
 
 RESULT_BADGE = {
     "supported_within_tested_environment": ("Supported (within tested environment)", "dt-ok"),

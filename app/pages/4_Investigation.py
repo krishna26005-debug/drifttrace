@@ -25,6 +25,13 @@ if method != "drifttrace-enhanced":
     st.warning("Baseline output: ranked candidate units only. Ranking: " + ", ".join(f"`{u}`" for u in inv["ranked_units"]))
     st.caption("Predicted causal set by this baseline: " + (", ".join(inv["predicted_causal_units"]) or "none"))
 else:
+    from components import theme
+    g = theme.evidence_graph_3d(inv)
+    if g is not None:
+        st.subheader("Evidence graph (3D)")
+        st.plotly_chart(g, width="stretch")
+        st.caption("Drag to rotate, or press ▶ Rotate. Upper ring = change units, lower ring = regressed cases; a line means a recorded hypothesis explains that case "
+                   "(green = supported within the tested environment, amber = inconclusive, red = weakened). Layout is cosmetic; links come from the recorded report.")
     st.subheader("Hypotheses")
     for h in inv["hypotheses"]:
         text, cls = ui.RESULT_BADGE[h["result"]]

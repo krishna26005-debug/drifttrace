@@ -31,7 +31,8 @@ st.caption("'Fully correct' = right outcome AND exactly the causal units (see Me
 st.subheader("By expected outcome (denominators shown)")
 kinds = sorted({r["expected_outcome"] for r in rows})
 fig = go.Figure()
-colors = {"baseline-diff-only": "#9aa0a6", "baseline-trace-heuristic": "#5f8fd6", "drifttrace-enhanced": "#1b6b4a"}
+from components import theme
+colors = {"baseline-diff-only": "#8B93B8", "baseline-trace-heuristic": "#22D3EE", "drifttrace-enhanced": "#7C6CFF"}
 for m in names:
     ys, txt = [], []
     for k in kinds:
@@ -39,7 +40,9 @@ for m in names:
         ok = sum(1 for r in sub if r["fully_correct"])
         ys.append(100 * ok / len(sub)); txt.append(f"{ok}/{len(sub)}")
     fig.add_bar(x=[f"{k} (n={len([r for r in rows if r['method'] == m and r['expected_outcome'] == k])})" for k in kinds], y=ys, name=names[m], text=txt, textposition="outside", marker_color=colors[m])
-fig.update_layout(yaxis=dict(title="% fully correct", range=[0, 115]), height=360, margin=dict(l=10, r=10, t=10, b=10), legend=dict(orientation="h", y=-0.25))
+fig.update_layout(yaxis=dict(title="% fully correct", range=[0, 115]), bargap=0.25)
+theme.style_fig(fig, 380)
+fig.update_traces(marker_line_width=0, textfont_color="#E8EBF8")
 st.plotly_chart(fig, width="stretch")
 st.caption("Baselines cannot output 'inconclusive', so they score 0 on the inconclusive scenarios by construction.")
 

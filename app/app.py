@@ -7,7 +7,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / "src"))
 import streamlit as st  # noqa: E402
 
-st.set_page_config(page_title="DriftTrace", page_icon="🔎", layout="wide")
+st.set_page_config(page_title="DriftTrace", page_icon="🌀", layout="wide")
 pages = [
     st.Page("pages/1_Overview.py", title="Overview", default=True),
     st.Page("pages/2_Version_Comparison.py", title="Version Comparison"),

@@ -58,3 +58,18 @@ def test_review_controls_disabled_in_read_only(monkeypatch):
     assert not at.exception
     assert any("disabled in the read-only" in c.value for c in at.caption)
     assert len(at.text_input) == 0
+
+
+def test_evidence_graph_builds_for_every_scenario():
+    import sys, json
+    sys.path.insert(0, str(APP))
+    from components import theme
+    from drifttrace.utils.paths import SAMPLE_RUNS_DIR
+    n = 0
+    for f in sorted(SAMPLE_RUNS_DIR.glob("*/TST-*.json")) + sorted(SAMPLE_RUNS_DIR.glob("*/DEV-*.json")):
+        inv = json.loads(f.read_text(encoding="utf-8"))["investigations"]["drifttrace-enhanced"]
+        fig = theme.evidence_graph_3d(inv)
+        if fig is not None:
+            n += 1
+            assert all(t.type == "scatter3d" for t in fig.data)
+    assert n >= 20
