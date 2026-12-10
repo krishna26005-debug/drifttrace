@@ -44,7 +44,7 @@
 | 12 UI | done | 7 pages; screenshots captured and inspected |
 | 13 Security/privacy | done | docs + code controls; no assessment claimed |
 | 14 Testing | done | 94 tests passing locally; Docker built/run; CI: 1 run passed on GitHub (https://github.com/krishna26005-debug/drifttrace/actions/runs/48536910846) |
-| 15 Deployment | deployed on Streamlit Community Cloud (user-created); reachable 2026-12-10; read-only flag not yet set | see VERIFICATION_REPORT |
+| 15 Deployment | deployed on Streamlit Community Cloud (user-created); reachable 2026-12-10; read-only enabled and re-verified | see VERIFICATION_REPORT |
 | LLM addendum | implemented, mock-tested, mock-tested + live smoke runs on local Ollama llama3.2:3b and hosted Gemini 2.5 Flash (OpenAI-compat endpoint) | no API credentials |
 
 Commands of note: `python scripts/run_benchmark.py --split all`, `python scripts/make_reports.py`, `python -m pytest`, `docker build -t drifttrace:local .`.
