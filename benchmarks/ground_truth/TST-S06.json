@@ -1,0 +1,13 @@
+{
+  "scenario_id": "TST-S06",
+  "category": "prompt_policy",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "prompt:policy"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Abstention instruction removed.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

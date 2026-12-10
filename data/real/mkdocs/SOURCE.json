@@ -1,0 +1,10 @@
+{
+ "project": "MkDocs",
+ "repo": "https://github.com/mkdocs/mkdocs.git",
+ "license": "BSD-2-Clause (see repo LICENSE)",
+ "tags": {
+  "1.5.0": "0d9e3414e128b1fb1397c22ef60846f762b45a01",
+  "1.6.0": "0998fec7eb32d269f02c6d87071d6163c251db30"
+ },
+ "note": "text extracted from docs/*.md; code blocks removed"
+}

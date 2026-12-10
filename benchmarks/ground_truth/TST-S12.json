@@ -1,0 +1,15 @@
+{
+  "scenario_id": "TST-S12",
+  "category": "decoys_only",
+  "expected_outcome": "no_regression",
+  "causal_units": [],
+  "decoy_units": [
+    "doc:modified:KB-SUP-003",
+    "doc:added:KB-GEN-001",
+    "prompt:template"
+  ],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Only fact-preserving edits; no regression expected.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

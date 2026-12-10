@@ -1,0 +1,25 @@
+{
+  "scenario_id": "TST-S15",
+  "category": "inconclusive_missing_metadata",
+  "expected_outcome": "inconclusive",
+  "causal_units": [
+    "unknown:retrieval"
+  ],
+  "decoy_units": [
+    "doc:added:KB-GEN-001"
+  ],
+  "joint_groups": [],
+  "hidden_ops": [
+    {
+      "op": "set",
+      "path": "retrieval.top_k",
+      "value": 1
+    },
+    {
+      "op": "unrecord",
+      "section": "retrieval"
+    }
+  ],
+  "notes": "Retrieval config of version B was not recorded; the true change (top_k 4->1) is hidden from the investigator.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

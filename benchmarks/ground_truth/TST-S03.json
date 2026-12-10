@@ -1,0 +1,13 @@
+{
+  "scenario_id": "TST-S03",
+  "category": "document_modified",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:modified:KB-SET-001"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Guest limit edited from 5 to 2.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

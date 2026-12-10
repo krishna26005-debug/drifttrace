@@ -1,0 +1,19 @@
+{
+  "scenario_id": "TST-S14",
+  "category": "redundant_causes",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:added:KB-SET-003L",
+    "doc:modified:KB-SET-003"
+  ],
+  "decoy_units": [],
+  "joint_groups": [
+    [
+      "doc:added:KB-SET-003L",
+      "doc:modified:KB-SET-003"
+    ]
+  ],
+  "hidden_ops": [],
+  "notes": "Two changes each sufficient to break the same case.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

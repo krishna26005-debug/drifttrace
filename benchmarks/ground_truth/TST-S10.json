@@ -1,0 +1,14 @@
+{
+  "scenario_id": "TST-S10",
+  "category": "two_independent_causes",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:modified:KB-SUB-001",
+    "prompt:policy"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Truncated doc and abstention removal affect different cases.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

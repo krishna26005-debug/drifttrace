@@ -1,0 +1,13 @@
+{
+  "scenario_id": "TST-S04",
+  "category": "chunking_change",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "section:chunking"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Chunks shrink to 40 words, no overlap.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

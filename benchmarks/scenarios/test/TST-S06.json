@@ -1,0 +1,22 @@
+{
+  "scenario_id": "TST-S06",
+  "split": "test",
+  "title": "Scenario TST-S06",
+  "base_version_id": "V-BASE",
+  "changed_version_id": "V-TST-S06-B",
+  "recorded_change_ops": [
+    {
+      "op": "set",
+      "path": "prompt.policy.abstain_on_weak_evidence",
+      "value": false
+    }
+  ],
+  "case_split": "test",
+  "evidence_available": [
+    "version records of A and B",
+    "recorded A/B runs on the case split",
+    "ability to run controlled reruns of recorded configurations"
+  ],
+  "reproduction": "python scripts/run_benchmark.py --scenario TST-S06",
+  "limitations": "Synthetic scenario on a synthetic knowledge base and a deterministic extractive agent; not a production incident."
+}

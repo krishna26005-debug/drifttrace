@@ -1,0 +1,13 @@
+{
+  "scenario_id": "DEV-S03",
+  "category": "document_modified",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:modified:KB-ACC-002"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Reset-link expiry edited to a wrong value.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

@@ -1,0 +1,26 @@
+{
+  "scenario_id": "TST-S13",
+  "split": "test",
+  "title": "Scenario TST-S13",
+  "base_version_id": "V-BASE",
+  "changed_version_id": "V-TST-S13-B",
+  "recorded_change_ops": [
+    {
+      "op": "add_doc",
+      "file": "stale/KB-SET-004L.md"
+    },
+    {
+      "op": "set",
+      "path": "generation.max_sentences",
+      "value": 2
+    }
+  ],
+  "case_split": "test",
+  "evidence_available": [
+    "version records of A and B",
+    "recorded A/B runs on the case split",
+    "ability to run controlled reruns of recorded configurations"
+  ],
+  "reproduction": "python scripts/run_benchmark.py --scenario TST-S13",
+  "limitations": "Synthetic scenario on a synthetic knowledge base and a deterministic extractive agent; not a production incident."
+}

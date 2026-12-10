@@ -1,0 +1,13 @@
+{
+  "scenario_id": "TST-S07",
+  "category": "prompt_policy",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "prompt:policy"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Citation instruction removed (answers uncited).",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

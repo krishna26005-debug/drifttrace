@@ -1,0 +1,13 @@
+{
+  "scenario_id": "TST-S02",
+  "category": "document_removed",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:removed:KB-SUB-001"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Cancellation doc removed.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

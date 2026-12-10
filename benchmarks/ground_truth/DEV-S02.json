@@ -1,0 +1,13 @@
+{
+  "scenario_id": "DEV-S02",
+  "category": "document_removed",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:removed:KB-BIL-003"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Invoices/payment-methods doc removed.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

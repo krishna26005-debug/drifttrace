@@ -1,0 +1,13 @@
+{
+  "scenario_id": "TST-S01",
+  "category": "stale_document_added",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:added:KB-BIL-002L"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Archived 2023 refund policy with a 14-day window added.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

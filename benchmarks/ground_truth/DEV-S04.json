@@ -1,0 +1,13 @@
+{
+  "scenario_id": "DEV-S04",
+  "category": "retrieval_top_k",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "section:retrieval"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "top_k 4 -> 1.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

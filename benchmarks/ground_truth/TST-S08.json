@@ -1,0 +1,13 @@
+{
+  "scenario_id": "TST-S08",
+  "category": "generation_config",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "section:generation"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Generator limited to one sentence.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

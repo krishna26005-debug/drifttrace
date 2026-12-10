@@ -1,0 +1,13 @@
+{
+  "scenario_id": "DEV-S06",
+  "category": "tool_unavailable",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "tool:service_status"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Status tool disabled.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

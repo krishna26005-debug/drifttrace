@@ -1,0 +1,13 @@
+{
+  "scenario_id": "DEV-S01",
+  "category": "stale_document_added",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:added:KB-SET-004L"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Archived API-limit doc with conflicting numbers is added.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

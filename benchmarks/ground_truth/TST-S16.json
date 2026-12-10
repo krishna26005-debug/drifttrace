@@ -1,0 +1,19 @@
+{
+  "scenario_id": "TST-S16",
+  "category": "inconclusive_unrecorded_env",
+  "expected_outcome": "inconclusive",
+  "causal_units": [],
+  "decoy_units": [
+    "doc:modified:KB-SUP-003"
+  ],
+  "joint_groups": [],
+  "hidden_ops": [
+    {
+      "op": "env",
+      "key": "service_status_fail",
+      "value": true
+    }
+  ],
+  "notes": "Status backend outage in B's runtime environment, not part of any recorded version metadata.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

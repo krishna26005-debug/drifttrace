@@ -1,0 +1,15 @@
+{
+  "scenario_id": "DEV-S07",
+  "category": "decoys_only",
+  "expected_outcome": "no_regression",
+  "causal_units": [],
+  "decoy_units": [
+    "doc:modified:KB-SET-002",
+    "doc:added:KB-REL-001",
+    "prompt:template"
+  ],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Only fact-preserving edits; no regression expected.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

@@ -1,0 +1,1149 @@
+{
+ "source": {
+  "project": "MkDocs",
+  "repo": "https://github.com/mkdocs/mkdocs.git",
+  "license": "BSD-2-Clause (see repo LICENSE)",
+  "tags": {
+   "1.0.4": "592e0852fe9e9c6c1316da818a8db402f73ff0c0",
+   "1.1.2": "ff0b7260564e65b6547fd41753ec971e4237823b",
+   "1.2.4": "6c1eb589f472c9bf3360e5687c3a40002c7ac804",
+   "1.3.1": "a17a25c60eb6622556bd74735fab84403f319dd5",
+   "1.4.3": "3d1b0113c2e3785c59f263c1bff9a76382dc883e",
+   "1.5.3": "00b648f0884244a139f034554b59a032113176f6",
+   "1.6.1": "bb7e8b62185b11d9f59bb7f50b13c15134f62f8a"
+  },
+  "excluded": [
+   "release-notes",
+   "about/",
+   "img/",
+   "CNAME"
+  ],
+  "note": "docs/**/*.md except release notes/about; code blocks removed; sections = H2/H3"
+ },
+ "mode": "offline-deterministic; real docs; mechanically generated cases; structural gold; no human labels",
+ "pairs": [
+  {
+   "pair": "MKG-1.0.4-1.1.2",
+   "A": "1.0.4",
+   "B": "1.1.2",
+   "n_cases": 67,
+   "pass_A": 31,
+   "pass_B": 29,
+   "n_units": 7,
+   "n_changed_docs": 7,
+   "n_regressed": 7,
+   "n_local": 7,
+   "n_nonlocal": 0,
+   "verdict": "identified",
+   "explained_cases": 7,
+   "residual_cases": 0,
+   "budget": {
+    "experiments_used": 26,
+    "max_experiments": 60,
+    "case_runs_used": 472,
+    "max_case_runs": 60000
+   },
+   "methods": {
+    "drifttrace-enhanced": {
+     "precision": 0.6,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-custom-themes",
+      "doc:modified:MK-ug-styling-your-docs",
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-custom-themes",
+      "doc:modified:MK-ug-writing-your-docs"
+     ]
+    },
+    "baseline-diff-only": {
+     "precision": 0.42857142857142855,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-custom-themes",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-plugins",
+      "doc:modified:MK-ug-styling-your-docs",
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-custom-themes",
+      "doc:modified:MK-ug-writing-your-docs"
+     ]
+    },
+    "baseline-trace-heuristic": {
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666,
+     "predicted": [
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-custom-themes",
+      "doc:modified:MK-ug-styling-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-custom-themes",
+      "doc:modified:MK-ug-writing-your-docs"
+     ]
+    }
+   },
+   "hypotheses": [
+    {
+     "units": [
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-019",
+      "104_112-034",
+      "104_112-040",
+      "104_112-062"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-custom-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-033"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-styling-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-036"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-065"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-index"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-056"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-plugins"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-017",
+      "104_112-027"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-custom-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-038"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-custom-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "104_112-031",
+      "104_112-059"
+     ]
+    }
+   ],
+   "validation": []
+  },
+  {
+   "pair": "MKG-1.1.2-1.2.4",
+   "A": "1.1.2",
+   "B": "1.2.4",
+   "n_cases": 70,
+   "pass_A": 30,
+   "pass_B": 21,
+   "n_units": 17,
+   "n_changed_docs": 17,
+   "n_regressed": 12,
+   "n_local": 12,
+   "n_nonlocal": 0,
+   "verdict": "partially_explained",
+   "explained_cases": 11,
+   "residual_cases": 20,
+   "budget": {
+    "experiments_used": 60,
+    "max_experiments": 60,
+    "case_runs_used": 3552,
+    "max_case_runs": 60000
+   },
+   "methods": {
+    "drifttrace-enhanced": {
+     "precision": 0.5,
+     "recall": 1.0,
+     "predicted": [
+      "doc:added:MK-dg-index",
+      "doc:added:MK-dg-plugins",
+      "doc:added:MK-dg-themes",
+      "doc:added:MK-dg-translations",
+      "doc:added:MK-getting-started",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration",
+      "doc:removed:MK-ug-custom-themes",
+      "doc:removed:MK-ug-plugins",
+      "doc:removed:MK-ug-styling-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration",
+      "doc:removed:MK-ug-custom-themes",
+      "doc:removed:MK-ug-plugins",
+      "doc:removed:MK-ug-styling-your-docs"
+     ]
+    },
+    "baseline-diff-only": {
+     "precision": 0.29411764705882354,
+     "recall": 1.0,
+     "predicted": [
+      "doc:added:MK-dg-index",
+      "doc:added:MK-dg-plugins",
+      "doc:added:MK-dg-themes",
+      "doc:added:MK-dg-translations",
+      "doc:added:MK-getting-started",
+      "doc:added:MK-ug-choosing-your-theme",
+      "doc:added:MK-ug-customizing-your-theme",
+      "doc:added:MK-ug-index",
+      "doc:added:MK-ug-installation",
+      "doc:added:MK-ug-localizing-your-theme",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-writing-your-docs",
+      "doc:removed:MK-ug-custom-themes",
+      "doc:removed:MK-ug-plugins",
+      "doc:removed:MK-ug-styling-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration",
+      "doc:removed:MK-ug-custom-themes",
+      "doc:removed:MK-ug-plugins",
+      "doc:removed:MK-ug-styling-your-docs"
+     ]
+    },
+    "baseline-trace-heuristic": {
+     "precision": 0.6666666666666666,
+     "recall": 0.4,
+     "predicted": [
+      "doc:added:MK-dg-themes",
+      "doc:modified:MK-ug-configuration",
+      "doc:removed:MK-ug-custom-themes"
+     ],
+     "gold": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-configuration",
+      "doc:removed:MK-ug-custom-themes",
+      "doc:removed:MK-ug-plugins",
+      "doc:removed:MK-ug-styling-your-docs"
+     ]
+    }
+   },
+   "hypotheses": [
+    {
+     "units": [
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-016",
+      "112_124-044"
+     ]
+    },
+    {
+     "units": [
+      "doc:removed:MK-ug-custom-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-028",
+      "112_124-029",
+      "112_124-034",
+      "112_124-041",
+      "112_124-042",
+      "112_124-044",
+      "112_124-062"
+     ]
+    },
+    {
+     "units": [
+      "doc:added:MK-dg-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-015",
+      "112_124-017",
+      "112_124-027",
+      "112_124-029",
+      "112_124-042"
+     ]
+    },
+    {
+     "units": [
+      "doc:added:MK-getting-started"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-012",
+      "112_124-017"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-index"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-001",
+      "112_124-003",
+      "112_124-004",
+      "112_124-005",
+      "112_124-006",
+      "112_124-007",
+      "112_124-008",
+      "112_124-009",
+      "112_124-010",
+      "112_124-011"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:removed:MK-ug-styling-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-059",
+      "112_124-060"
+     ]
+    },
+    {
+     "units": [
+      "doc:added:MK-dg-plugins"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-027",
+      "112_124-044"
+     ]
+    },
+    {
+     "units": [
+      "doc:removed:MK-ug-plugins"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-017",
+      "112_124-052",
+      "112_124-054",
+      "112_124-055",
+      "112_124-056",
+      "112_124-057"
+     ]
+    },
+    {
+     "units": [
+      "doc:added:MK-dg-index"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-027"
+     ]
+    },
+    {
+     "units": [
+      "doc:added:MK-ug-customizing-your-theme"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-dg-translations"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "112_124-017",
+      "112_124-055"
+     ]
+    },
+    {
+     "units": [
+      "doc:added:MK-ug-index"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-ug-installation"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-ug-choosing-your-theme"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-ug-localizing-your-theme"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    }
+   ],
+   "validation": []
+  },
+  {
+   "pair": "MKG-1.2.4-1.3.1",
+   "A": "1.2.4",
+   "B": "1.3.1",
+   "n_cases": 92,
+   "pass_A": 40,
+   "pass_B": 40,
+   "n_units": 4,
+   "n_changed_docs": 4,
+   "n_regressed": 2,
+   "n_local": 1,
+   "n_nonlocal": 1,
+   "verdict": "identified",
+   "explained_cases": 2,
+   "residual_cases": 0,
+   "budget": {
+    "experiments_used": 10,
+    "max_experiments": 60,
+    "case_runs_used": 80,
+    "max_case_runs": 60000
+   },
+   "methods": {
+    "drifttrace-enhanced": {
+     "precision": 0.5,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-ug-configuration"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-themes"
+     ]
+    },
+    "baseline-diff-only": {
+     "precision": 0.25,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-ug-choosing-your-theme",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-themes"
+     ]
+    },
+    "baseline-trace-heuristic": {
+     "precision": 0.5,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-ug-configuration"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-themes"
+     ]
+    }
+   },
+   "hypotheses": [
+    {
+     "units": [
+      "doc:modified:MK-dg-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "124_131-027",
+      "124_131-080"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "124_131-053",
+      "124_131-062"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-choosing-your-theme"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    }
+   ],
+   "validation": []
+  },
+  {
+   "pair": "MKG-1.3.1-1.4.3",
+   "A": "1.3.1",
+   "B": "1.4.3",
+   "n_cases": 93,
+   "pass_A": 40,
+   "pass_B": 42,
+   "n_units": 18,
+   "n_changed_docs": 18,
+   "n_regressed": 7,
+   "n_local": 7,
+   "n_nonlocal": 0,
+   "verdict": "identified",
+   "explained_cases": 7,
+   "residual_cases": 0,
+   "budget": {
+    "experiments_used": 46,
+    "max_experiments": 60,
+    "case_runs_used": 700,
+    "max_case_runs": 60000
+   },
+   "methods": {
+    "drifttrace-enhanced": {
+     "precision": 0.7142857142857143,
+     "recall": 1.0,
+     "predicted": [
+      "doc:added:MK-dg-README",
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-dg-translations",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-writing-your-docs"
+     ]
+    },
+    "baseline-diff-only": {
+     "precision": 0.2777777777777778,
+     "recall": 1.0,
+     "predicted": [
+      "doc:added:MK-dg-README",
+      "doc:added:MK-dg-api",
+      "doc:added:MK-ug-README",
+      "doc:added:MK-ug-cli",
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-dg-translations",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-choosing-your-theme",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-customizing-your-theme",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-installation",
+      "doc:modified:MK-ug-localizing-your-theme",
+      "doc:modified:MK-ug-writing-your-docs",
+      "doc:removed:MK-dg-index",
+      "doc:removed:MK-ug-index"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-writing-your-docs"
+     ]
+    },
+    "baseline-trace-heuristic": {
+     "precision": 0.5714285714285714,
+     "recall": 0.8,
+     "predicted": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-dg-translations",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-writing-your-docs",
+      "doc:removed:MK-dg-index"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-ug-deploying-your-docs",
+      "doc:modified:MK-ug-writing-your-docs"
+     ]
+    }
+   },
+   "hypotheses": [
+    {
+     "units": [
+      "doc:modified:MK-dg-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "131_143-021",
+      "131_143-026"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "131_143-002",
+      "131_143-072"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-plugins"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "131_143-005"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-translations"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "131_143-046"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-index"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "131_143-091",
+      "131_143-093"
+     ]
+    },
+    {
+     "units": [
+      "doc:removed:MK-dg-index"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-dg-README"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "131_143-002"
+     ]
+    },
+    {
+     "units": [
+      "doc:added:MK-ug-README"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-getting-started"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-choosing-your-theme"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-localizing-your-theme"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:removed:MK-ug-index"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-dg-api"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-ug-cli"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-customizing-your-theme"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-installation"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:added:MK-dg-README",
+      "doc:modified:MK-getting-started"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "131_143-038"
+     ]
+    }
+   ],
+   "validation": []
+  },
+  {
+   "pair": "MKG-1.4.3-1.5.3",
+   "A": "1.4.3",
+   "B": "1.5.3",
+   "n_cases": 97,
+   "pass_A": 46,
+   "pass_B": 46,
+   "n_units": 11,
+   "n_changed_docs": 11,
+   "n_regressed": 4,
+   "n_local": 4,
+   "n_nonlocal": 0,
+   "verdict": "identified",
+   "explained_cases": 4,
+   "residual_cases": 0,
+   "budget": {
+    "experiments_used": 28,
+    "max_experiments": 60,
+    "case_runs_used": 344,
+    "max_case_runs": 60000
+   },
+   "methods": {
+    "drifttrace-enhanced": {
+     "precision": 0.5,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-ug-configuration"
+     ],
+     "gold": [
+      "doc:modified:MK-ug-configuration"
+     ]
+    },
+    "baseline-diff-only": {
+     "precision": 0.09090909090909091,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-dg-api",
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-dg-translations",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-choosing-your-theme",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-customizing-your-theme",
+      "doc:modified:MK-ug-localizing-your-theme",
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-ug-configuration"
+     ]
+    },
+    "baseline-trace-heuristic": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-ug-configuration"
+     ],
+     "gold": [
+      "doc:modified:MK-ug-configuration"
+     ]
+    }
+   },
+   "hypotheses": [
+    {
+     "units": [
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "143_153-002",
+      "143_153-056",
+      "143_153-057",
+      "143_153-059",
+      "143_153-067",
+      "143_153-094"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-getting-started"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-writing-your-docs"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-themes"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-plugins"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-translations"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-customizing-your-theme"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-api"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-index"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-choosing-your-theme"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-localizing-your-theme"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "143_153-055"
+     ]
+    }
+   ],
+   "validation": []
+  },
+  {
+   "pair": "MKG-1.5.3-1.6.1",
+   "A": "1.5.3",
+   "B": "1.6.1",
+   "n_cases": 104,
+   "pass_A": 49,
+   "pass_B": 49,
+   "n_units": 8,
+   "n_changed_docs": 8,
+   "n_regressed": 4,
+   "n_local": 4,
+   "n_nonlocal": 0,
+   "verdict": "identified",
+   "explained_cases": 4,
+   "residual_cases": 0,
+   "budget": {
+    "experiments_used": 54,
+    "max_experiments": 60,
+    "case_runs_used": 548,
+    "max_case_runs": 60000
+   },
+   "methods": {
+    "drifttrace-enhanced": {
+     "precision": 0.42857142857142855,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-choosing-your-theme",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started"
+     ]
+    },
+    "baseline-diff-only": {
+     "precision": 0.375,
+     "recall": 1.0,
+     "predicted": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-README",
+      "doc:modified:MK-ug-choosing-your-theme",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started"
+     ]
+    },
+    "baseline-trace-heuristic": {
+     "precision": 0.3333333333333333,
+     "recall": 0.6666666666666666,
+     "predicted": [
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-README",
+      "doc:modified:MK-ug-configuration",
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "gold": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-dg-themes",
+      "doc:modified:MK-getting-started"
+     ]
+    }
+   },
+   "hypotheses": [
+    {
+     "units": [
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-042",
+      "153_161-045",
+      "153_161-047",
+      "153_161-048",
+      "153_161-063"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-getting-started"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-048"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-index"
+     ],
+     "result": "inconclusive",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-themes"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-030"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-README"
+     ],
+     "result": "weakened_by_available_evidence",
+     "explained": []
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-027"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-plugins"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-001"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-ug-choosing-your-theme"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-051"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-dg-plugins",
+      "doc:modified:MK-ug-configuration"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-054"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-getting-started",
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-064"
+     ]
+    },
+    {
+     "units": [
+      "doc:modified:MK-index",
+      "doc:modified:MK-ug-deploying-your-docs"
+     ],
+     "result": "supported_within_tested_environment",
+     "explained": [
+      "153_161-045"
+     ]
+    }
+   ],
+   "validation": []
+  }
+ ]
+}

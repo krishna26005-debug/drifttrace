@@ -1,0 +1,14 @@
+{
+  "scenario_id": "DEV-S08",
+  "category": "two_independent_causes",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "section:chunking",
+    "prompt:policy"
+  ],
+  "decoy_units": [],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "Chunking change and citation-instruction removal affect different cases.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

@@ -1,0 +1,132 @@
+[
+ {
+  "probe": "P1 same-section decoy leaf",
+  "description": "retrieval.top_k 4->1 (matters) and retrieval.k1 1.2->1.5 changed together; units are whole sections",
+  "verdict": "identified",
+  "predicted_causal_units": [
+   "section:retrieval"
+  ],
+  "residual_cases": [],
+  "hypotheses": [
+   {
+    "units": [
+     "section:retrieval"
+    ],
+    "kind": "single",
+    "result": "supported_within_tested_environment"
+   }
+  ],
+  "experiments": 4,
+  "reason": "All 26 regression signals in 9 regressed cases are explained by supported hypotheses within the tested environment (hypotheses H-001). This supports, but does not prove, a causal role in this synthetic setting."
+ },
+ {
+  "probe": "P2 real cause + unrecorded env fault",
+  "description": "doc edit (recorded) AND status-backend outage (unrecorded) both regress different cases",
+  "verdict": "partially_explained",
+  "predicted_causal_units": [
+   "doc:modified:KB-SET-001"
+  ],
+  "residual_cases": [
+   "TST-028",
+   "TST-029",
+   "TST-030"
+  ],
+  "hypotheses": [
+   {
+    "units": [
+     "doc:modified:KB-SET-001"
+    ],
+    "kind": "single",
+    "result": "supported_within_tested_environment"
+   }
+  ],
+  "experiments": 4,
+  "reason": "2 of 14 regression signals are explained by supported hypotheses; 3 case(s) retain unexplained signals: 3 regressed case(s) are not reproduced when B's recorded configuration is rerun, which indicates an unrecorded factor (e.g. environment) -- controlled reruns cannot explain them."
+ },
+ {
+  "probe": "P3 three overlapping causes",
+  "description": "stale doc + modified doc + retrieval.min_score=99 (retrieval returns nothing): later cause masks earlier ones",
+  "verdict": "partially_explained",
+  "predicted_causal_units": [
+   "section:retrieval"
+  ],
+  "residual_cases": [
+   "TST-018"
+  ],
+  "hypotheses": [
+   {
+    "units": [
+     "section:retrieval"
+    ],
+    "kind": "single",
+    "result": "supported_within_tested_environment"
+   },
+   {
+    "units": [
+     "doc:modified:KB-SET-003"
+    ],
+    "kind": "single",
+    "result": "inconclusive"
+   },
+   {
+    "units": [
+     "doc:added:KB-SET-003L"
+    ],
+    "kind": "single",
+    "result": "inconclusive"
+   }
+  ],
+  "experiments": 14,
+  "reason": "79 of 81 regression signals are explained by supported hypotheses; 1 case(s) retain unexplained signals."
+ },
+ {
+  "probe": "P4 tiny budget (max 3 experiments)",
+  "description": "interaction scenario TST-S13 style with budget 3",
+  "verdict": "inconclusive",
+  "predicted_causal_units": [],
+  "residual_cases": [
+   "TST-005",
+   "TST-008"
+  ],
+  "hypotheses": [
+   {
+    "units": [
+     "section:generation"
+    ],
+    "kind": "single",
+    "result": "inconclusive"
+   },
+   {
+    "units": [
+     "doc:added:KB-SET-004L"
+    ],
+    "kind": "single",
+    "result": "inconclusive"
+   }
+  ],
+  "experiments": 3,
+  "reason": "Inconclusive — more evidence is required. No hypothesis is supported by controlled reruns: the controlled-rerun budget was exhausted before all planned tests ran."
+ },
+ {
+  "probe": "P5 tool config unrecorded",
+  "description": "status tool disabled, but tools section not recorded in B",
+  "verdict": "inconclusive",
+  "predicted_causal_units": [],
+  "residual_cases": [
+   "TST-028",
+   "TST-029",
+   "TST-030"
+  ],
+  "hypotheses": [
+   {
+    "units": [
+     "unknown:tools"
+    ],
+    "kind": "single",
+    "result": "inconclusive"
+   }
+  ],
+  "experiments": 0,
+  "reason": "Inconclusive — more evidence is required. No hypothesis is supported by controlled reruns: untestable units due to missing metadata: ['unknown:tools']; version B is incomplete so reversion tests are impossible."
+ }
+]

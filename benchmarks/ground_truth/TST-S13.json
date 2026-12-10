@@ -1,0 +1,19 @@
+{
+  "scenario_id": "TST-S13",
+  "category": "interaction",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:added:KB-SET-004L",
+    "section:generation"
+  ],
+  "decoy_units": [],
+  "joint_groups": [
+    [
+      "doc:added:KB-SET-004L",
+      "section:generation"
+    ]
+  ],
+  "hidden_ops": [],
+  "notes": "max_sentences 3->2 alone breaks one case; for TST-005 the stale API doc and max_sentences=2 are jointly required (found by pair search over single-change pool before the investigator was run).",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

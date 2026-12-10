@@ -1,0 +1,17 @@
+{
+  "scenario_id": "TST-S11",
+  "category": "cause_plus_decoys",
+  "expected_outcome": "identified",
+  "causal_units": [
+    "doc:modified:KB-SET-003"
+  ],
+  "decoy_units": [
+    "doc:modified:KB-SUP-003",
+    "doc:added:KB-GEN-001",
+    "prompt:template"
+  ],
+  "joint_groups": [],
+  "hidden_ops": [],
+  "notes": "One real cause among cosmetic/irrelevant changes.",
+  "_warning": "GROUND TRUTH - read only by drifttrace.benchmarking; never by the investigator."
+}

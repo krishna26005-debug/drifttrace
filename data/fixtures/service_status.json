@@ -1,0 +1,10 @@
+{
+  "_note": "Synthetic fixture for the reference agent's service_status tool.",
+  "as_of": "2026-03-01T09:00:00Z",
+  "components": {
+    "web app": "operational",
+    "api": "operational",
+    "email notifications": "degraded performance",
+    "exports": "operational"
+  }
+}
